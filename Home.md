@@ -1,1 +1,1 @@
-Welcome to the 2nd-Team5-Final-Project wiki!
+[오브젝티브 시스템](https://github.com/NbcampUnreal/2nd-Team5-Final-Project/wiki/%EC%98%A4%EB%B8%8C%EC%A0%9D%ED%8B%B0%EB%B8%8C-%EC%8B%9C%EC%8A%A4%ED%85%9C)
