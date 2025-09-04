@@ -8,14 +8,11 @@ USLAICombatComponent* AI의 전투 로직 및 의사결정을 담당하는 컴�
 USLAILODComponent* AI의 최적화를 위한 LOD(Level of Detail)를 관리하는 컴포넌트입니다.<br>
 USLAIAttributeComponent* AI의 체력, 공격력 등 속성을 관리하는 컴포넌트입니다.<br>
 <br>
-Functions
-SetPrimaryState() void(const FGameplayTag NewState) AI의 주 상태를 새로운 게임플레이 태그로 설정합니다.<br>
-IsInPrimaryState() bool(const FGameplayTag State) AI가 특정 상태 태그를 가지고 있는지 확인합니다.<br>
-<br>
 Pointers
 BornSpawner ASLSwarmSpawner* 이 캐릭터를 스폰한 스포너에 대한 포인터입니다.<br>
 BattleManager ASLBattleManager* 이 캐릭터가 속한 전투를 관리하는 배틀 매니저에 대한 포인터입니다.<br>
 <br>
-</div><div _ngcontent-ng-c1381889704="" hide-from-message-actions="" class="table-footer hide-from-message-actions ng-star-inserted"><button _ngcontent-ng-c1381889704="" mat-button="" class="mdc-button mat-mdc-button-base mat-mdc-button mat-unthemed" mat-ripple-loader-uninitialized="" mat-ripple-loader-class-name="mat-mdc-button-ripple" jslog="184701;track:generic_click,impression;BardVeMetadataKey:[[&quot;r_c14f70080d90b9d1&quot;,&quot;c_f5418e755b095be2&quot;,null,null,null,null,null,null,1,null,null,null,0]]"><span class="mat-mdc-button-persistent-ripple mdc-button__ripple"></span><span class="mdc-button__label"><span _ngcontent-ng-c1381889704="" class="export-sheets-button"><span _ngcontent-ng-c1381889704="" class="export-sheets-icon"><mat-icon _ngcontent-ng-c1381889704="" role="img" fonticon="drive_spreadsheet" class="mat-icon notranslate google-symbols mat-ligature-font mat-icon-no-color" aria-hidden="true" data-mat-icon-type="font" data-mat-icon-name="drive_spreadsheet"></mat-icon></span><span _ngcontent-ng-c1381889704="">Sheets로 내보내기</span></span></span><span class="mat-focus-indicator"></span><span class="mat-mdc-button-touch-target"></span></button></div><!----></div></table-block><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----></response-element></div></div><p></p><h2><b>4. 사용 방법 (Usage)</b></h2><p></p><p>이 AI Character는 일반적으로 레벨에 직접 배치하여 사용하기보다는, <code>ASLSwarmSpawner</code>를 통해 동적으로 스폰 및 관리되도록 설계되었습니다.</p><p>AI의 죽음과 같은 특정 이벤트에 대응하려면 <code>OnMonsterDied</code> 델리게이트에 원하는 함수를 바인딩하여 사용할 수 있습니다. 또한, <code>OnDeath</code>와 같은 <code>BlueprintImplementableEvent</code>를 자식 블루프린트 클래스에서 구현하여 C++ 코드를 수정하지 않고도 기능을 확장할 수 있습니다.</p><!--EndFragment-->
+
+사용 방법 (Usage)</b></h2><p></p><p>이 AI Character는 일반적으로 레벨에 직접 배치하여 사용하기보다는, <code>ASLSwarmSpawner</code>를 통해 동적으로 스폰 및 관리되도록 설계되었습니다.</p><p>AI의 죽음과 같은 특정 이벤트에 대응하려면 <code>OnMonsterDied</code> 델리게이트에 원하는 함수를 바인딩하여 사용할 수 있습니다. 또한, <code>OnDeath</code>와 같은 <code>BlueprintImplementableEvent</code>를 자식 블루프린트 클래스에서 구현하여 C++ 코드를 수정하지 않고도 기능을 확장할 수 있습니다.</p><!--EndFragment-->
 </body>
 </html>
